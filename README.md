@@ -69,7 +69,9 @@ Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-This project is released under the [MIT](LICENSE) license. Third-party dependency licenses are listed in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
+Project-owned code is released under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), identified as `LicenseRef-MITNC-1.0`. The license is based on [the-shop/mitnc](https://github.com/the-shop/mitnc). Its party-specific restrictions make it a source-available license, not an OSI-approved open-source license or the standard MIT license.
+
+Third-party code, dependencies and native libraries retain their original licenses; see [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md). This change does not revoke rights already granted for earlier MIT-licensed releases.
 
 ---
 

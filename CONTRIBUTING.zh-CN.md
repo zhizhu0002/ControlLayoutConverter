@@ -94,4 +94,4 @@ APK 输出在 `app/build/outputs/apk/`。
 
 ## 六、许可
 
-本项目基于 [MIT License](LICENSE) 开源。提交贡献即表示你同意将该贡献以 MIT 许可授权给本项目。
+项目自有代码采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)。该许可包含针对特定主体的限制，属于源码可用许可证，并非 OSI 认可的开源许可证。提交贡献即表示你同意将自己的贡献以 MITNC-1.0 授权给本项目。第三方组件保留其原有许可。

@@ -2,7 +2,7 @@
 
 **English** | [简体中文](THIRD_PARTY_LICENSES.zh-CN.md)
 
-This project (ControlLayoutConverter) is licensed under the [MIT License](LICENSE) and uses the third-party open-source libraries and components listed below. We thank the authors of those projects.
+Project-owned code in ControlLayoutConverter is licensed under [MITNC-1.0](LICENSE). The third-party open-source libraries and components listed below retain their original licenses and are not relicensed under MITNC-1.0. We thank the authors of those projects.
 
 > This file records license information for the third-party components that this project depends on directly, for compliance reference only. The authoritative text of each license is the LICENSE file in that project's own repository.
 
@@ -54,5 +54,5 @@ All of the following are published by JetBrains / AndroidX / Google under the **
 
 ## Notes
 
-- This project **does not depend on any GPL/AGPL or other strongly copyleft-licensed components**, so licensing this project (including derivative code) under MIT is compatible.
+- MITNC-1.0 applies only to code the project's copyright holders are entitled to license. Third-party copyright notices, license texts and redistribution requirements remain applicable.
 - If you have questions about a particular component's license, refer to the LICENSE file in that component's own repository.

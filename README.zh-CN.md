@@ -69,7 +69,9 @@ APK 输出在 `app/build/outputs/apk/`。
 
 ## 许可证
 
-本项目基于 [MIT](LICENSE) 许可开源。第三方依赖许可证见 [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)。
+项目自有代码采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)，许可证标识为 `LicenseRef-MITNC-1.0`，条款来源为 [the-shop/mitnc](https://github.com/the-shop/mitnc)。该许可证包含针对特定主体的使用限制，属于源码可用许可证，并非 OSI 认可的开源许可证，也不等同于标准 MIT 许可证。
+
+第三方代码、依赖和原生库仍保留其原有许可，详见 [THIRD_PARTY_LICENSES.zh-CN.md](THIRD_PARTY_LICENSES.zh-CN.md)。此次变更不撤销此前 MIT 许可版本已经授予的权利。
 
 ---
 

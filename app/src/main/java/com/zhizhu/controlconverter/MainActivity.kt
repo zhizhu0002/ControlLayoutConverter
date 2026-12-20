@@ -967,7 +967,7 @@ private fun InfoTab(
         ) {
             Column(Modifier.padding(horizontal = 8.dp, vertical = 4.dp)) {
                 BasicComponent(title = strings.developerLabel, summary = "zhizhu0002")
-                BasicComponent(title = strings.licenseLabel, summary = "MIT License")
+                BasicComponent(title = strings.licenseLabel, summary = "MITNC-1.0")
                 ArrowPreference(
                     title = strings.thirdPartyTitle,
                     summary = strings.thirdPartySummary,

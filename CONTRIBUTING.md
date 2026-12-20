@@ -94,4 +94,4 @@ Use concise, change-oriented descriptions, for example:
 
 ## 6. License
 
-This project is released under the [MIT License](LICENSE). By submitting a contribution, you agree to license that contribution to this project under the MIT license.
+Project-owned code is released under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), a source-available license with party-specific restrictions, not an OSI-approved open-source license. By submitting a contribution, you agree to license your contribution under MITNC-1.0. Third-party components retain their original licenses.

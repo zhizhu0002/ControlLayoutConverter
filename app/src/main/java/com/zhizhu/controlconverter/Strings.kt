@@ -144,7 +144,7 @@ val ZH = Strings(
     navHome = "主页",
     navAbout = "关于",
 
-    appTitle = "控件转换",
+    appTitle = "ControlLayoutConverter",
     appSubtitle = "FCL · ZL1/Pojav · ZL2",
     statusReady = "选择或粘贴一个布局 JSON",
     statusProcessingPrefix = "处理中 · ",
@@ -201,7 +201,7 @@ val ZH = Strings(
     languageEn = "English",
     aboutSection = "关于",
     developerLabel = "开发者",
-    licenseLabel = "开源许可证",
+    licenseLabel = "许可证",
     thirdPartyTitle = "第三方开源项目",
     thirdPartySummary = "查看许可证与致谢",
 
@@ -261,7 +261,7 @@ val EN = Strings(
     navHome = "Home",
     navAbout = "About",
 
-    appTitle = "Control Conversion",
+    appTitle = "ControlLayoutConverter",
     appSubtitle = "FCL · ZL1/Pojav · ZL2",
     statusReady = "Select or paste a layout JSON",
     statusProcessingPrefix = "Processing · ",
@@ -318,7 +318,7 @@ val EN = Strings(
     languageEn = "English",
     aboutSection = "About",
     developerLabel = "Developer",
-    licenseLabel = "Open Source License",
+    licenseLabel = "License",
     thirdPartyTitle = "Third-Party Projects",
     thirdPartySummary = "View licenses & credits",
 

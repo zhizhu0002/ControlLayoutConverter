@@ -91,7 +91,7 @@ object CrashLogStore {
         val prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
         val now = SimpleDateFormat("yyyy-MM-dd HH:mm:ss.SSS", Locale.US).format(Date())
         val report = buildString {
-            appendLine("FCL ZL 控件转换失败")
+            appendLine("ControlLayoutConverter 转换失败")
             appendLine("time=$now")
             appendLine("input=$input")
             appendLine("target=$target")
@@ -118,7 +118,7 @@ object CrashLogStore {
         val now = SimpleDateFormat("yyyy-MM-dd HH:mm:ss", Locale.US).format(Date())
         val stack = throwable.stackTraceToString().takeLast(12000)
         val log = buildString {
-            appendLine("FCL ZL 控件转换器崩溃日志")
+            appendLine("ControlLayoutConverter 崩溃日志")
             appendLine("time=$now")
             appendLine("thread=$threadName")
             appendLine("android=${Build.VERSION.RELEASE} (API ${Build.VERSION.SDK_INT})")
