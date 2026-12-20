@@ -5,6 +5,25 @@
 
 > 自 0.7 起，新增记录采用中英双语；此前的历史记录保持中文原样。
 
+## [0.8] - 2026-12-20
+
+### 名称 / Naming
+
+- 应用名称统一为 **ControlLayoutConverter**，同步更新中英文桌面名称、应用标题、HTML 页面及诊断日志；调试版保留 `Debug` 后缀。
+  Unified the app name as **ControlLayoutConverter** across Chinese and English launcher labels, app titles, the HTML page and diagnostic logs; debug builds retain the `Debug` suffix.
+
+### 许可证 / License
+
+- 项目自有代码改用 **MIT + NO CLAUDE License（MITNC-1.0）**，同步更新关于页及中英文说明、贡献指南。该许可属于源码可用许可证，并非 OSI 认可的开源许可证。
+  Project-owned code now uses **MIT + NO CLAUDE License (MITNC-1.0)**. Updated the About page, bilingual documentation and contribution guides. This is a source-available license, not an OSI-approved open-source license.
+- 第三方组件保留其原有许可；此前 MIT 许可版本已经授予的权利不受此次变更影响。
+  Third-party components retain their original licenses; rights already granted for earlier MIT-licensed releases are unaffected.
+
+### 版本 / Version
+
+- `versionName`: `0.8`；`versionCode`: `9`。本次未修改布局转换逻辑。
+  `versionName`: `0.8`; `versionCode`: `9`. Layout conversion logic is unchanged in this release.
+
 ## [0.7] - 2026-10-03
 
 ### 界面 / Interface
